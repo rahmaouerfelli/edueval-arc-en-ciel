@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+venv/
+.venv/
+*.pyc
+*.pyo
+
+# Database files
+*.sqlite3
+*.sqlite3-journal
+
+# Excel data files (may contain PII)
+*.xlsx
+*.xls
+
+# Stray editor backup files
+*.env)
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "calcul_manipulation_concrete",
+    "domain": "Calcul",
+    "technique": "Manipulation concrète avec matériel",
+    "description": "Utiliser des jetons, des cubes ou une ardoise pour représenter les opérations arithmétiques de manière tangible. Permet de visualiser les concepts avant l'abstraction.",
+    "duration": "15 minutes par séance",
+    "frequency": "2-3 fois par semaine"
+  },
+  {
+    "id": "calcul_routines_structurees",
+    "domain": "Calcul",
+    "technique": "Intégration dans les rituels de classe",
+    "description": "Incorporer les exercices de calcul dans les routines quotidiennes comme l'appel, la date ou la météo chiffrée pour exploiter les points forts en discipline.",
+    "duration": "5-10 minutes quotidiennes",
+    "frequency": "quotidienne"
+  },
+  {
+    "id": "lecture_decodage_fluide",
+    "domain": "Lecture",
+    "technique": "Lecture répétée avec feedback",
+    "description": "Faire relire des textes plusieurs fois en fournissant un feedback immédiat sur la fluidité et la compréhension.",
+    "duration": "10-15 minutes",
+    "frequency": "3 fois par semaine"
+  },
+  {
+    "id": "production_ecrite_dictee_adulte",
+    "domain": "Production écrite",
+    "technique": "Dictée à l'adulte",
+    "description": "Séparer l'idée de la contrainte graphique en dictant les phrases à l'élève qui les écrit, permettant de se concentrer sur la structure.",
+    "duration": "15 minutes",
+    "frequency": "3 fois par semaine"
+  },
+  {
+    "id": "production_ecrite_modeles_textes",
+    "domain": "Production écrite",
+    "technique": "Utilisation de modèles issus de lectures",
+    "description": "Utiliser les textes lus et appréciés par l'élève comme modèles pour structurer ses propres productions écrites.",
+    "duration": "20 minutes",
+    "frequency": "2 fois par semaine"
+  },
+  {
+    "id": "numeration_jeux_nombres",
+    "domain": "Numération",
+    "technique": "Jeux de manipulation numérique",
+    "description": "Utiliser des jeux avec des nombres (dominos, cartes, puzzles) pour renforcer la reconnaissance et la manipulation des nombres.",
+    "duration": "15 minutes",
+    "frequency": "2-3 fois par semaine"
+  },
+  {
+    "id": "geometrie_vocabulaire_spatial",
+    "domain": "Géométrie",
+    "technique": "Activités avec règle et compas",
+    "description": "Introduire le vocabulaire spatial à travers des activités pratiques de tracé et de mesure avec des outils concrets.",
+    "duration": "20 minutes",
+    "frequency": "1 fois par semaine"
+  },
+  {
+    "id": "geometrie_calculs_perimetre",
+    "domain": "Géométrie",
+    "technique": "Lien avec le calcul (périmètre, aire)",
+    "description": "Relier les figures géométriques aux calculs numériques en travaillant sur les périmètres et aires pour exploiter les forces en numération.",
+    "duration": "15 minutes",
+    "frequency": "1-2 fois par semaine"
+  },
+  {
+    "id": "comportement_renforcement_positif",
+    "domain": "Comportement",
+    "technique": "Système de récompenses structuré",
+    "description": "Mettre en place un système de points ou de jetons pour récompenser les comportements positifs et autonomes.",
+    "duration": "continu",
+    "frequency": "quotidienne"
+  },
+  {
+    "id": "comportement_routines_classe",
+    "domain": "Comportement",
+    "technique": "Participation aux rituels de classe",
+    "description": "Impliquer l'élève dans l'organisation des routines quotidiennes pour renforcer l'autonomie et la discipline.",
+    "duration": "5-10 minutes",
+    "frequency": "quotidienne"
+  }
+]

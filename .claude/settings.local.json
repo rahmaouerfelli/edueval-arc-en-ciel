@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item *)",
+      "PowerShell(Invoke-RestMethod -Uri \"http://localhost:8000/\" -Method GET | ConvertTo-Json)",
+      "PowerShell(curl.exe -sk https://127.0.0.1:8000/health)",
+      "PowerShell(1..5 | ForEach-Object { $r = curl.exe -s http://127.0.0.1:8000/health; Write-Output \"Request $_ : $r\" })",
+      "PowerShell(taskkill *)",
+      "PowerShell(netstat -b -n 2>&1 | Select-String -Context 0,1 \":8000\" | Select-Object -First 20 | ForEach-Object { $_.Line })",
+      "WebFetch(domain:discovery.ucl.ac.uk)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(C:\\\\Python314\\\\Scripts\\\\pip.exe install pypdf 2>&1 | Select-Object -Last 5)",
+      "PowerShell(C:\\\\Python314\\\\python.exe -c \"import pypdf; print\\('ok', pypdf.__version__\\)\")",
+      "PowerShell(C:\\\\Users\\\\rahma\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe -m pip install pypdf 2>&1 | Select-Object -Last 3)",
+      "PowerShell(C:\\\\Users\\\\rahma\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe -m pip install pypdf 2>&1 | Select-Object -First)",
+      "PowerShell(C:\\\\Users\\\\rahma\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\Scripts\\\\pip.exe install pypdf 2>&1 | Select-Object -First 3; C:\\\\Users\\\\rahma\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe -c \"import pypdf; print\\('ok'\\)\")",
+      "PowerShell(C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\backend\\\\.venv\\\\Scripts\\\\python.exe -m pip install pypdf 2>&1 | Select-Object -First 3)",
+      "PowerShell(C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\backend\\\\.venv\\\\Scripts\\\\python.exe -m pip install pypdf --no-warn-script-location 2>&1)",
+      "PowerShell(C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\backend\\\\.venv\\\\Scripts\\\\python.exe -c \"import pypdf; import numpy; print\\('pypdf', pypdf.__version__, '| numpy ok'\\)\")",
+      "PowerShell(& \"C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\backend\\\\.venv\\\\Scripts\\\\python.exe\" -c \"import pkg_resources; print\\([p.project_name for p in pkg_resources.working_set]\\)\")",
+      "PowerShell(& \"C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\backend\\\\.venv\\\\Scripts\\\\python.exe\" -m pip list 2>$null)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\rahma\\\\Downloads\\\\background\" -Force | ForEach-Object { \"$\\($_.Name\\) [$\\($_.Extension\\)] $\\($_.Length\\) bytes\" })",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\frontend\\\\public\\\\landing\" -Force | Where-Object { $_.Length -gt 0 } | Format-List Name, Length)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\frontend\\\\public\" -Recurse -Force | Where-Object { $_.Length -gt 0 } | Format-List Name, FullName, Length)",
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\\\\frontend\\\\src\" -Recurse -Depth 3 | Where-Object { !$_.PSIsContainer } | Select-Object Name, Directory | Format-Table -AutoSize)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\rahma\\\\Desktop\\\\Nejib21-main\" -Force | Select-Object Name, @{Name=\"Type\";Expression={if\\($_.PSIsContainer\\){\"DIR\"}else{\"FILE\"}}} | Format-Table -AutoSize)",
+      "PowerShell(winget *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell($env:PATH = $env:PATH + \";C:\\\\Program Files\\\\Git\\\\bin;C:\\\\Program Files\\\\Git\\\\cmd\"; where.exe gh 2>$null; Write-Host \"exit: $LASTEXITCODE\")",
+      "PowerShell(gh auth *)"
+    ]
+  }
+}
